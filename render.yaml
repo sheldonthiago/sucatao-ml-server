@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sucatao-ml-server
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ML_CLIENT_ID
+        value: 5262271486988767
+      - key: ML_CLIENT_SECRET
+        sync: false        # você preenche manualmente no Render
+      - key: ML_REDIRECT_URI
+        sync: false        # preenchido depois com a URL do Render
